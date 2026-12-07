@@ -2,7 +2,7 @@
   "devDependencies": {
     "@enonic-types/core": "^8",
     "@enonic-types/global": "^8",
-    "@enonic-types/guillotine": "^9.0.1",
+    "@enonic-types/guillotine": "^9.0.2",
     "@enonic-types/lib-content": "^8",
     "@enonic-types/lib-context": "^8",
     "@enonic-types/lib-portal": "^8",
